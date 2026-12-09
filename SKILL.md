@@ -1,6 +1,19 @@
 ---
 name: universal-image-gen
+slug: universal-image-gen
+version: 1.0.0
+displayName: Universal Image Generation
+summary: 通用生图技能：接口地址、模型、密钥由用户自配，支持任意 OpenAI 兼容生图端点，首次使用弹窗配置
 description: 通用生图技能，通过用户自配的 OpenAI 兼容 images/generations 接口生成图片。支持任意厂商（OpenAI、Azure、第三方中转、自建服务），model/base_url/api_key 由用户配置文件或环境变量提供。当用户要求"生成图片/画一张图"，且希望通过自定义接口而非 WorkBuddy 内置 ImageGen 出图时使用；也用于用户要求安装、配置、迁移、重新配置通用生图技能的场景。
+description_zh: 通用生图技能，自带接口配置，首次使用弹窗收集 base_url / Key / 模型，支持任意 OpenAI 兼容生图接口
+description_en: Universal image generation skill with bring-your-own endpoint; interactive first-use setup for any OpenAI-compatible images API
+tags:
+  - image-generation
+  - workbuddy
+  - openai-compatible
+  - bring-your-own-key
+license: MIT
+homepage: https://github.com/SecSunshine/universal-image-gen
 ---
 
 # Universal Image Generation
