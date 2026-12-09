@@ -1,0 +1,11 @@
+{
+  "base_url": "https://api.openai.com/v1/images/generations",
+  "api_key": "YOUR_API_KEY_HERE",
+  "model": "gpt-image-1",
+  "size": "1024x1024",
+  "response_format": "url",
+  "referer": "",
+  "n": 1,
+  "timeout": 180,
+  "extra_body": {}
+}

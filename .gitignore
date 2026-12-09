@@ -1,0 +1,7 @@
+# 用户配置含密钥，绝不提交
+config.json
+
+# Python 缓存
+__pycache__/
+*.pyc
+.DS_Store
